@@ -1,5 +1,7 @@
 [[Home | Home]]<br />
+[[Install| install]]<br />
 [[Menus | menus]]<br />
+[[Switches| switches]]<br />
 
 1. [[Logs | logs]]<br />
 1. [[Register & Update| update]]<br />
