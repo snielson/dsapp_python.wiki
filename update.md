@@ -1,2 +1,2 @@
-### Update & Register
+### Register & Update menu
 WIP
