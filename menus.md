@@ -1,10 +1,10 @@
 #### dsapp menus
 Menus in dsapp
 
-[[Logs | logs]]<br />
-[[Register & Update| update]]<br />
-[[Database | datebase]]<br />
-[[Certificates | certificates]]<br />
-[[User Issues | user_issues]]<br />
-[[User Info | user_info]]<br />
-[[Checks & Queries | queries]]<br />
+1. [[Logs | logs]]<br />
+1. [[Register & Update| update]]<br />
+1. [[Database | datebase]]<br />
+1. [[Certificates | certificates]]<br />
+1. [[User Issues | user_issues]]<br />
+1. [[User Info | user_info]]<br />
+1. [[Checks & Queries | queries]]<br />
