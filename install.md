@@ -3,20 +3,20 @@ Steps to install or update dsapp on a SLES server
 
 **New Install**<br />
 1. Unzip the dsapp.zip<br />
-`unzip dsapp.zip`
+`unzip dsapp.zip`<br />
 2. Install dsapp rpm<br />
 `rpm -ivh dsapp-<version>.noarch.rpm`
 
 **Update**<br />
 1. Unzip the dsapp.zip<br />
-`unzip dsapp.zip`
+`unzip dsapp.zip`<br />
 2. Update dsapp<br />
 `rpm -Uvh dsapp-<version>.noarch.rpm`
 
 **Testing pre-builds**<br />
 1. Remove any old build of dsapp<br />
-`rpm -e dsapp`
+`rpm -e dsapp`<br />
 2. Unzip the dsapp.zip<br />
-`unzip dsapp.zip`
+`unzip dsapp.zip`<br />
 3. Install dsapp rpm<br />
 `rpm -ivh dsapp-<version>.noarch.rpm`
