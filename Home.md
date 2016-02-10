@@ -8,7 +8,7 @@ dsapp is designed to be a server-side tool aimed to help customers and engineers
 **Menus in dsapp**<br />
 [[Menus | menus]]<br />
 
-**Start up switchesin dsapp**<br />
+**Start up switches in dsapp**<br />
 [[Switches | switches]]<br />
 
 
