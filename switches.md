@@ -1,6 +1,6 @@
 ### Start up switches in dsapp
 * -h, --help<br />
-show this help message and exit
+show all startup switches
 * --version<br />
 show dsapp version number
 * --updateDsapp<br />
