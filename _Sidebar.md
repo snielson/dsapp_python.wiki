@@ -1,3 +1,4 @@
+### Table of Content
 [[Home | Home]]<br />
 [[Install| install]]<br />
 [[Menus | menus]]<br />
