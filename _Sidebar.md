@@ -2,7 +2,7 @@
 [[Install| install]]<br />
 [[Menus | menus]]<br />
 [[Switches| switches]]<br />
-
+***
 1. [[Logs | logs]]<br />
 1. [[Register & Update| update]]<br />
 1. [[Database | datebase]]<br />
