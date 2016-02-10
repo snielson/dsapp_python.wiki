@@ -24,3 +24,6 @@ Prompts to fix the membershipCache table with listed information
   1. **Clean up and start over (Everything)**<br />
   Drops all database, and recreates them<br />
   Cleans up all attachments
+  1. **Uninstall Mobility**<br />
+  Removes all mobility, and postgres RPMs<br />
+  Removes all mobility, and postgres directories
