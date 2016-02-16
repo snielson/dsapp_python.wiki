@@ -1,6 +1,6 @@
 #### How to install dsapp
 Steps to install or update dsapp on a SLES server<br />
-Typing "dsapp" without quotes to run dsapp
+Type "dsapp" without quotes to run dsapp
 
 **New Install**<br />
 1. Unzip the dsapp.zip<br />
