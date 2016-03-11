@@ -3,6 +3,7 @@ Steps to install or update dsapp on a SLES server<br />
 Type "dsapp" without quotes to run dsapp
 
 ***Download dsapp***<br />
+Copy and paste into a SLES terminal<br />
 `wget -O dsapp.zip https://github.com/snielson/dsapp_python/releases/download/latest/dsapp.zip`
 
 **New Install**<br />
