@@ -35,7 +35,7 @@ Force runs dsapp
 Change database password
 * -cl, --clear<br />
 Remove encryption from XMLs
-* -re, --restore<br />
+* --config {backup, restore}<br />
 Restore Mobility Menu
 * --setlog {debug,info,warning}<br />
 Set the logging level
