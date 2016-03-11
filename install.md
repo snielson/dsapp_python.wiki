@@ -4,7 +4,7 @@ Type "dsapp" without quotes to run dsapp
 
 ***Download dsapp***<br />
 Copy and paste into a SLES terminal<br />
-`wget -O dsapp.zip https://github.com/snielson/dsapp_python/releases/download/latest/dsapp.zip`
+<sub>`wget -O dsapp.zip https://github.com/snielson/dsapp_python/releases/download/latest/dsapp.zip`</sub>
 
 **New Install**<br />
 1. Unzip the dsapp.zip<br />
