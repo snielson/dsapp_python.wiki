@@ -18,6 +18,13 @@ Copy and paste into a SLES terminal<br />
 2. Update dsapp<br />
 `rpm -Uvh dsapp-<version>.noarch.rpm`
 
+**Install with no dependencies**<br />
+Used if installing mobility with `dsapp --config restore` switch<br />
+1. Unzip the dsapp.zip<br />
+`unzip dsapp.zip`<br />
+2. Update dsapp<br />
+`rpm -Uvh dsapp-<version>.noarch.rpm --nodeps`
+
 **Testing pre-builds**<br />
 1. Remove any old build of dsapp<br />
 `rpm -e dsapp`<br />
