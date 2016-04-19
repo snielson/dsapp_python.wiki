@@ -11,3 +11,4 @@
 1. [[User Issues | user_issues]]<br />
 1. [[User Info | user_info]]<br />
 1. [[Checks & Queries | queries]]<br />
+1. [[Known Issues | known_issues]]<br />
