@@ -6,6 +6,8 @@
 1. **GroupWise checks options...**<br />
   1. **Check user over SOAP**<br />
   1. **Check GroupWise folder structure**<br />
+  1. **Count user shared folders**<br />
+  1. **Count all users shared folders**<br />
 1. **Remove & reinitialize users options...**<br />
  1. **Force remove user/group db references**<br />
   1. **Remove user/group (restarts configengine)**<br />
