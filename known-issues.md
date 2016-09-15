@@ -7,4 +7,4 @@ dsapp will need to be shutdown, or the services started/shutdown one agent at a 
 <br /><br />
 * **Upgrade dsapp on SLES 12 removes libpython2.6.so.1.0**<br />
 Upgrading dsapp to v240 or older on SLES 12 will remove the libpython2.6.so.1.0 library<br />
-This problem has been resolved in dsapp v241 RPMs. It can also be corrected by reinstalling the current RPM
+This problem has been resolved in dsapp v241 or newer RPMs. It can also be corrected by reinstalling the current RPM
