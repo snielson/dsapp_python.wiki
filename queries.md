@@ -13,9 +13,9 @@ Print all mobility events, grouped by user
   1. **View user attachments**<br />
 Print table of users attachments name, size, timestamp, and filestore id
   1. **View total attachment size by users**<br />
-Print table of users and their total attachment size, group by user
+Print table of users and their total attachment size, grouped by user
   1. **Check Mobility attachments count**<br />
-Compares attachments in the database with the attachments on the file system
+Compares attachments in the database with the attachments on the filesystem
 1. **Performance...**<br />
   1. **Total query strings**<br />
 Parse logs for all query_strings, and creates a sqlite database<br />
