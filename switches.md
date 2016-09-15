@@ -39,6 +39,6 @@ Remove encryption from XMLs
 Restore Mobility Menu
 * --setlog {debug,info,warning}<br />
 Set the logging level
-* --debugMenu
+* --debugMenu<br />
 Used to show variables and results which may otherwise be hidden<br />
 Useful for debugging GMS and dsapp
