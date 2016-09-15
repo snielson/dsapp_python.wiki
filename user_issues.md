@@ -36,6 +36,12 @@ Force all failed users to start the reinitialize process
 Force all users to start the reinitialize process<br />
 <br />
 1. **User authentication issues**<br />
+Parse mobility-agent.log for all authentication key words, and prints the latest one found
 1. **Change user application name**<br />
+Updates user GroupWise and device application name in the database<br />
+Displays the default application names
 1. **Change user FDN**<br />
+Updates the users full LDAP context<br />
+Checks for the current FDN, and prompts for new context
 1. **What deleted this (contact, email, folder, calendar)?**<br />
+Checks mobility database for user input. Displays found items in table
