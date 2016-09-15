@@ -8,3 +8,6 @@
   1. **View user attachments**<br />
   1. **View total attachment size by users**<br />
   1. **Check Mobility attachments count**<br />
+1. **Performance...**<br />
+  1. **Total query strings**<br />
+  1. **Check manual syncing devices**<br />
