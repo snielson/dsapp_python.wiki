@@ -17,7 +17,7 @@ Print table of users and their total attachment size, grouped by user
   1. **Check Mobility attachments count**<br />
 Compares attachments in the database with the attachments on the filesystem
 1. **Performance...**<br />
-  1. **Show all devices and commands**<br />
+  1. **Top device requests**<br />
 Parse logs for all query_strings, and creates a sqlite database<br />
 Prints all users, devices, command type, and count
   1. **Check manual syncing devices**<br />
