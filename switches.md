@@ -31,6 +31,8 @@ Print list of all devices with count
 Fix mobility encryption with old hostname
 * -f, --force<br />
 Force runs dsapp
+* -r, --reinit<br />
+Reinitialize all users
 * -db, --database<br />
 Change database password
 * -cl, --clear<br />
